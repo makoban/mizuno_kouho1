@@ -1,0 +1,29 @@
+# Exclude everything by default
+*
+
+# Include the essentials
+!.gitignore
+!index.html
+!ポートフォリオ素材/
+!ポートフォリオ素材/*/
+!ポートフォリオ素材/*/page_*.jpg
+
+# S・Y selected images
+!ポートフォリオ素材/S・Yさん/SY_04.jpg
+!ポートフォリオ素材/S・Yさん/SY_05.jpg
+!ポートフォリオ素材/S・Yさん/SY_09.jpg
+!ポートフォリオ素材/S・Yさん/SY_12.jpg
+!ポートフォリオ素材/S・Yさん/SY_21.jpg
+!ポートフォリオ素材/S・Yさん/SY_30.jpg
+!ポートフォリオ素材/S・Yさん/SY_37.jpg
+!ポートフォリオ素材/S・Yさん/SY_44.jpg
+
+# H・Y selected images
+!ポートフォリオ素材/H・Yさん/作品01.png
+!ポートフォリオ素材/H・Yさん/作品03.png
+!ポートフォリオ素材/H・Yさん/作品05.png
+!ポートフォリオ素材/H・Yさん/作品10.png
+!ポートフォリオ素材/H・Yさん/作品15.png
+!ポートフォリオ素材/H・Yさん/作品20.png
+!ポートフォリオ素材/H・Yさん/作品25.png
+!ポートフォリオ素材/H・Yさん/作品30.png

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>水野プロダクション様 候補者ポートフォリオ一覧</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.7;
+    }
+    .header {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .header h1 { font-size: 28px; font-weight: 700; letter-spacing: 2px; margin-bottom: 8px; }
+    .header p { font-size: 14px; opacity: 0.8; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 30px 20px; }
+    .section-title {
+      font-size: 20px; font-weight: 700; color: #1a1a2e;
+      border-left: 4px solid #0f3460; padding-left: 12px; margin: 40px 0 20px;
+    }
+    .section-subtitle { font-size: 14px; color: #666; margin-bottom: 24px; }
+    .candidate-card {
+      background: #fff; border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      margin-bottom: 40px; overflow: hidden;
+    }
+    .card-header {
+      padding: 20px 24px; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .card-header-left { display: flex; align-items: center; gap: 16px; }
+    .candidate-name { font-size: 22px; font-weight: 700; color: #1a1a2e; }
+    .badge {
+      display: inline-block; padding: 4px 14px; border-radius: 20px;
+      font-size: 12px; font-weight: 600; white-space: nowrap;
+    }
+    .badge-dispatch { background: #e3f2fd; color: #1565c0; }
+    .badge-fulltime { background: #fce4ec; color: #c62828; }
+    .badge-contract { background: #f3e5f5; color: #7b1fa2; }
+    .badge-ready { background: #e8f5e9; color: #2e7d32; }
+    .badge-pending { background: #fff3e0; color: #e65100; }
+    .badge-confirmed { background: #e8f5e9; color: #2e7d32; }
+    .card-body { padding: 0 24px 16px; }
+    .description { font-size: 14px; color: #555; margin-bottom: 12px; line-height: 1.8; }
+    .highlight-list { list-style: none; padding: 0; margin-bottom: 8px; }
+    .highlight-list li { padding: 3px 0; font-size: 13px; color: #555; }
+    .highlight-list li::before { content: "●"; color: #0f3460; margin-right: 8px; font-size: 10px; }
+    .divider { height: 1px; background: #e0e0e0; margin: 0 24px 12px; }
+    .gallery-label {
+      padding: 0 24px 8px; font-size: 13px; font-weight: 600; color: #1a1a2e;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 0 24px 24px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 1px solid #e0e0e0;
+    }
+    .gallery img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+    .footer { text-align: center; padding: 30px 20px; color: #999; font-size: 12px; }
+    .lightbox-overlay {
+      display: none; position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.9); z-index: 1000;
+      justify-content: center; align-items: center; cursor: pointer;
+    }
+    .lightbox-overlay.active { display: flex; }
+    .lightbox-overlay img {
+      max-width: 92vw; max-height: 92vh; object-fit: contain; border-radius: 6px;
+    }
+    @media (max-width: 900px) {
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .header h1 { font-size: 20px; }
+      .candidate-name { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>水野プロダクション様</h1>
+    <p>候補者ポートフォリオ一覧　｜　作成日：2026年2月17日</p>
+  </div>
+
+  <div class="container">
+
+    <h2 class="section-title">即ご紹介可能な候補者</h2>
+    <p class="section-subtitle">本人確認済み・ご紹介準備が整っている候補者です。</p>
+
+    <!-- ===== S・Yさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">S・Yさん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+          <span class="badge badge-ready">即紹介可能</span>
+        </div>
+        <span class="badge badge-confirmed">本人確認済み</span>
+      </div>
+      <div class="card-body">
+        <p class="description">本日、ポートフォリオをご覧いただいた方です。本人確認済みで、即ご紹介が可能です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">作品サンプル</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/S・Yさん/SY_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_09.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_12.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_21.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_30.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_37.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/S・Yさん/SY_44.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== K・Yさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">K・Yさん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+        </div>
+        <span class="badge badge-confirmed">本人確認済み</span>
+      </div>
+      <div class="card-body">
+        <p class="description">
+          沖縄県在住。今年の4月以降、手が空くため次の仕事先を探しています。<br>
+          長らく東京でデザイン業に従事しており、沖縄へ移住。スキルも高く、制作スピードも早い方です。<br>
+          お話もしやすく、フルリモートが問題なければ、ぜひおすすめしたい方です。
+        </p>
+        <ul class="highlight-list">
+          <li>東京での豊富なデザイン経験</li>
+          <li>制作スピードが早い</li>
+          <li>コミュニケーション力が高い</li>
+          <li>フルリモート対応</li>
+          <li>2026年4月〜 参画可能</li>
+        </ul>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/K・Yさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Yさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== H・Yさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">H・Yさん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+        </div>
+        <span class="badge badge-confirmed">本人確認済み</span>
+      </div>
+      <div class="card-body">
+        <p class="description">
+          沖縄県在住。今年の4月以降から参画が可能です。<br>
+          東京でのデザイン実績が長く、ジャンルを問わずオールマイティーに対応が可能です。<br>
+          フルリモートが問題なければ、お人柄含め、ぜひおすすめしたい方です。
+        </p>
+        <ul class="highlight-list">
+          <li>グラフィックデザイン・広告デザイン全般</li>
+          <li>自治体・行政関連プロジェクト経験</li>
+          <li>スポーツ・イベント・ホスピタリティ分野</li>
+          <li>ジャンルを問わないオールマイティー対応</li>
+          <li>フルリモート対応</li>
+          <li>2026年4月〜 参画可能</li>
+        </ul>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">作品サンプル</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/H・Yさん/作品01.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品03.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品05.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品10.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品15.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品20.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品25.png" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/H・Yさん/作品30.png" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== 確認中セクション ===== -->
+    <h2 class="section-title">確認中の候補者</h2>
+    <p class="section-subtitle">本人へ連絡中・返答待ちの候補者です。</p>
+
+    <!-- ===== A・Mさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">A・Mさん</span>
+          <span class="badge badge-fulltime">正社員希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/A・Mさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・Mさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== K・Dさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">K・Dさん</span>
+          <span class="badge badge-contract">業務委託希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/K・Dさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Dさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== O・Cさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">O・Cさん</span>
+          <span class="badge badge-fulltime">正社員希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/O・Cさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Cさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== O・Kさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">O・Kさん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/O・Kさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/O・Kさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== K・Tさん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">K・Tさん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/K・Tさん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/K・Tさん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ===== A・M②さん ===== -->
+    <div class="candidate-card">
+      <div class="card-header">
+        <div class="card-header-left">
+          <span class="candidate-name">A・M②さん</span>
+          <span class="badge badge-dispatch">派遣希望</span>
+          <span class="badge badge-pending">返答待ち</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="description">本人へ連絡中。返答待ちの状況です。</p>
+      </div>
+      <div class="divider"></div>
+      <p class="gallery-label">ポートフォリオ抜粋</p>
+      <div class="gallery">
+        <img src="ポートフォリオ素材/A・M②さん/page_01.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_02.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_03.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_04.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_05.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_06.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_07.jpg" onclick="openLightbox(this.src)" loading="lazy">
+        <img src="ポートフォリオ素材/A・M②さん/page_08.jpg" onclick="openLightbox(this.src)" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    水野プロダクション様 候補者ポートフォリオ一覧 &copy; 2026
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="拡大表示">
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('active');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
